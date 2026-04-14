@@ -3,9 +3,6 @@ import time
 import json
 import os
 
-# ===== НАСТРОЙКИ TELEGRAM (ЗАМЕНИТЕ НА СВОИ!) =====
-TELEGRAM_BOT_TOKEN = "8310961937:AAHmpHZ2WCJG5lAfRjiSSgyXiH4DmyoJ0Vk"  # ← вставьте сюда токен
-TELEGRAM_CHAT_ID = "503713459"       # ← вставьте сюда Chat ID
 # =================================================
 
 # Файл для хранения списка аккаунтов
